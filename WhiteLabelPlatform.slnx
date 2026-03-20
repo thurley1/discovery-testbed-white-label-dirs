@@ -1,0 +1,5 @@
+<Project Path="src/Core/Platform.Core/Platform.Core.csproj" />
+<Project Path="src/Core/Platform.Data/Platform.Data.csproj" />
+<Project Path="src/Products/Acme/Acme.Customization/Acme.Customization.csproj" />
+<Project Path="src/Products/Globex/Globex.Customization/Globex.Customization.csproj" />
+<Project Path="src/Products/Initech/Initech.Customization/Initech.Customization.csproj" />

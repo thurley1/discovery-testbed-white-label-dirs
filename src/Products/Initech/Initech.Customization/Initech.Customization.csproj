@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Initech.Customization</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Core\Platform.Core\Platform.Core.csproj" />
+    <ProjectReference Include="..\..\..\Core\Platform.Data\Platform.Data.csproj" />
+  </ItemGroup>
+
+</Project>
